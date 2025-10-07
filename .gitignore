@@ -1,0 +1,14 @@
+# Build & Gradel
+.gradle/
+build/
+out/
+bin/
+
+#IDE
+.idea/
+*.iml
+.vscode/
+
+# OS Junk
+.DS_Store
+Thumbs.db
